@@ -18,8 +18,8 @@ Gyo runs the Sanctuary kitchen. Needs a portrait and walking sprite.
 
 ## What to Make
 
-- [ ] Walking sprite — 32x16px, 4 directions
-- [ ] Portrait — 80x48px
+- [x] Walking sprite — 32x16px, 4 directions
+- [x] Portrait — 80x48px
 - [ ] 1 key item (mail piece or character object)
 
 ## References

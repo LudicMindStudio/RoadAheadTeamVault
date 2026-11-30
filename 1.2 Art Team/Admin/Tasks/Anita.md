@@ -19,7 +19,7 @@ Anita is the dolphin researcher. WIP portrait needs finishing. Walking sprite al
 
 ## What to Make
 
-- [ ] Walking sprite — 32x16px, 4 directions
+- [x] Walking sprite — 32x16px, 4 directions
 - [ ] Finish WIP portrait (`anitawip.png` to 80x48px)
 - [ ] 1 key item (mail piece or character object)
 
