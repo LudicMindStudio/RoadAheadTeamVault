@@ -18,7 +18,7 @@ Felix is a stranded visitor at [[Carol's Reef- Location Outline|The Clam]]. Need
 
 ## What to Make
 
-- [ ] Walking sprite — 32x16px, 4 directions
+- [x] Walking sprite — 32x16px, 4 directions
 - [x] Portrait — 80x48px
 - [ ] 1 key item (mail piece or character object)
 
