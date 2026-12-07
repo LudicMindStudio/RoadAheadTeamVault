@@ -31,8 +31,8 @@ From [[00-master-overview]]: Memory Pipeline is a separate workstream.
 
 ## What to Make
 
-- [ ] Liam (younger) — portrait + walking sprite
-- [ ] Liam (older) — portrait + walking sprite
+- [x] Liam (younger) — portrait + walking sprite
+- [x] Liam (older) — portrait + walking sprite
 - [ ] Father — portrait + walking sprite
 - [ ] Mother — portrait + walking sprite
 - [ ] Sister (young Liana) — portrait + walking sprite
