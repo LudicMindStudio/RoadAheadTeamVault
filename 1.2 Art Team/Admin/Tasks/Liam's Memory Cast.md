@@ -38,7 +38,7 @@ From [[00-master-overview]]: Memory Pipeline is a separate workstream.
 - [x] Sister (young Liana) — portrait + walking sprite
 - [x] Sister (older Liana) — portrait + walking sprite
 - [x] Grandma — portrait + walking sprite
-- [ ] Old lady on beach — portrait + walking sprite
+- [x] Old lady on beach — portrait + walking sprite
 - [ ] Poki the cat — sprite
 
 ## References
